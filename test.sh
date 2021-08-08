@@ -71,3 +71,11 @@ echo -------------------------------------------
 cat ori.ini
 echo -------------------------------------------
 pause
+echo .
+echo .
+echo Expected: key2 of section2 commented
+$prg  /fic:ori.ini /section:"SeCtIoN2" /key:"KeY2"
+echo -------------------------------------------
+cat ori.ini
+echo -------------------------------------------
+pause
