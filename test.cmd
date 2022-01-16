@@ -45,7 +45,7 @@ echo -------------------------------------------
 pause
 echo .
 echo .
-echo Expected: key2 maj  and key2 stay key2
+echo Expected: section2:  value of key2 maj  and key stay key2
 %prg%  /fic:ori.ini /section:"section2" /key:"KEY2" /value:val8
 echo -------------------------------------------
 type ori.ini
@@ -69,7 +69,7 @@ echo -------------------------------------------
 pause
 echo .
 echo .
-echo Expected: key2 of section2 commented
+echo Expected: key2 of section2 set to null
 %prg%  /fic:ori.ini /section:"SeCtIoN2" /key:"KeY2"
 echo -------------------------------------------
 type ori.ini
